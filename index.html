@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assetes/css/style.css">
+</head>
+<body>
+    <header class="bg-primary text-white p-4 mb-4">
+        <h2>Card</h2>
+    </header>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 offset-md-3 mb-4">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <form id="PostForm">
+                            <div class="form-group">
+                                <label for="title">Title</label>
+                                <input type="text" id="title" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="content">Content</label>
+                                <input type="text" id="content" class="form-control">
+                            </div>
+                            <!-- <div class="form-group">
+                                <label for="userId">User Id</label>
+                                <select name="" id="userId" class="form-control">
+                                 <option value="1">1</option>
+                                 <option value="2">2</option>
+                                 <option value="3">3</option>
+                                 <option value="4">4</option>
+                                 <option value="5">5</option>
+                                </select>
+                            </div> -->
+                            <button type="submit" id="AddPostBtn" class="btn btn-outline-primary btn-sm btn-block ">Add Post</button>
+                            <button type="button" id="UpdatePostBtn" class="btn btn-outline-primary btn-sm btn-block d-none">Update Post</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="row" id="cardContainer">
+            <!-- <div class="col-md-6 offset-md-3">
+                  <div class="card">
+                    <div class="card-header">
+                        <h2></h2>
+                    </div>
+                    <div class="card-body">
+                        <p></p>
+                    </div>
+                    <div class="card-footer d-flex justify-content-between">
+                    <button class="btn btn-sm btn-outline-primary">Edit</button>
+                    <button class="btn btn-sm btn-outline-danger">Remove</button>
+                </div>
+                  </div>
+            </div> -->
+        </div>
+    </div>
+
+
+    <script src="./assetes/js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
